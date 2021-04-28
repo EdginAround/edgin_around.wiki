@@ -1,6 +1,7 @@
 # Intro
 
 This page contains game concept proposals. Most of them are not implemented yet. We will decide which ones will be implemented by
+
  * voting or
  * appointing product managers who will pick and further refine them.
 
@@ -39,7 +40,22 @@ a| This is the most important stat. When reaches zero - hero dies or turns into 
 
 ## Leveling up
 
-TODO
+Leveling up refers to increasing hero abilities over time. This will give player more incentive to play longer as new possibilities open during the game-play.
+
+Possible ways to level-up:
+
+|===
+| Name | Description
+
+| Skill tree
+| Players can chose to improve or gain ne abilities over time (after time interval or after completing tasks) from a "skill tree".
+
+| Items
+| Players can improve their stats by obtaining items (e.g. certain kinds of clothing can give damage resistance, shoes can give speed boost, weapons can give more attack damage)
+
+| Practice
+| Performing a certain action many times (e.g. shooting an arrow) can improve that skill over time (e.g. accuracy, range).
+|===
 
 ## Crafting
 
