@@ -70,9 +70,24 @@ Possible ways to level-up:
 
 |===
 
-## Gameplay
+## Game-play
 
-TODO
+There are many modes possible. Depending on player preferences they may like long or short play-throughs, single- or multi-player, dynamic combat or relaxing exploring.
+
+|===
+| Name | Description
+
+| Open World
+| Pretty much like `Don't Starve Together` - players are free to explore the world in their own pace, create base, level-up and pick quests at will.
+
+| Raising See level
+| This mode is similar to many Battle Royal games. Players compete alone or on teams up to five players to be the last standing player/team. As the number of players decreases (to force player-to-player encounters) the size of the "save" world decreases - in `Edgin' Around` it may be raising see level. This is a very fast paced mode - each play-through takes 10-50 minutes. Focus is more on combat than crafting, so valuable items may be dropped by computer/AI controlled monsters/mobs/bosses or random events.
+
+| Save the world
+| (_This is just a draft of a proposal_) The environment is very unstable, so to make sure the players survive they have to, not only survive in the environment, but also protect all the ecosystems to prevent them from a collapse.
+|===
+
+All modes contain elements of *competition* and *cooperation* between players.
 
 ## World/environment
 
