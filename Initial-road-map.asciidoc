@@ -1,0 +1,43 @@
+# Intro
+
+We will implement the game in small steps - starting from very few very simple concepts. Project phases:
+
+|===
+| Phase | Name | Explanation
+
+| Phase 1 | Proof of Concept (*PoC*)
+a| Implements very basic game setup (the game is not interesting nor fun to play):
+
+ * Initial game look-and-feel is chosen
+ * Multiplayer mode available (one server for whole world) but no login required. Hero is created when player joins and removed when player disconnects.
+ * Very simple game-play with limited number of resources (stones, wood, trees, basic food like mushrooms or berries) and few crafting recipes (axe, spear, clothing).
+ * Crafting of very few items.
+ * This phase is also the time to clarify goals for next phases.
+
+| Phase 2 | Minimal Viable Product (*MVP*)
+a| 
+
+ * Simplest features and mobs are implemented.
+ * First real mode is implemented (user account to login required).
+ * This is also the time to reach to a few selected people who may be interested in helping.
+
+| Phase 3 | First *alpha* release
+a| 
+
+ * Second real mode is implemented.
+ * We reach to wider, but still limited audience.
+ * Revisit features basing on alpha-user input.
+ * Start money crowd-sourcing campaigns and depending on results setup more servers in more places to decrease user ping.
+
+| Phase 4 | First *beta* release
+| To be defined
+
+| Phase 5 | First *stable* release
+| To be defined
+
+|===
+
+
+
+
+
