@@ -91,7 +91,22 @@ All modes contain elements of *competition* and *cooperation* between players.
 
 ## World/environment
 
-TODO
+|===
+| Name | Explanation
+
+| Globe
+| The world is a globe/planet with hills, mountains and oceans - this will make the game stand out from other games featuring usually a flat land.
+
+| Day-night cycle
+| During night visibility is reduced; without light sources, fear of darkness causes mood to decrease; wild animals and night predators become active.
+
+| Ecosystems
+| Globe shape of the planet causes different ecosystems/bioms with different seasonal weather to form in different parts of the world, e.g. ice in polar regions and jungles near the equator. Different kinds of plants and animals live in these ecosystems.
+
+| Under-waters
+| It's possible to explore oceans via swimming, diving and sailing.
+
+|===
 
 ## Opponents
 
