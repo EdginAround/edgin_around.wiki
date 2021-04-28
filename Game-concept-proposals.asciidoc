@@ -1,0 +1,64 @@
+# Intro
+
+This page contains game concept proposals. Most of them are not implemented yet. We will decide which ones will be implemented by
+ * voting or
+ * appointing product managers who will pick and further refine them.
+
+In a very big picture: `Edgin' Around` is going to be a game incorporating elements of Battle Royal and Survival genres: players need to gather food and resources need to survive as long as possible and avoid death. 
+
+# Proposals
+
+## Hero stats
+
+Stats are numerical values assigned to players/heroes/mobs describing their condition. Ideas about hero stats:
+
+|===
+2.1+| Basic stats 2.1+| Extended stats proposals
+
+| Stat name | Description | Stat name | Description
+
+| Health
+a| This is the most important stat. When reaches zero - hero dies or turns into a ghost and drops all or part of the inventory. Alternative proposals:
+
+* increases slowly over time, increase rate can be influences by other stats, eaten food or applied healing items
+* can be restored by foods or healing items
+| Health
+| Just like the basic version, but every part of the body can be injured separately.
+
+.2+| Hunger .2+| Restored by eating foods. When low decreases health and mood.
+| Hunger | Just like basic hunger.
+| Thirst | Restored by drinking. Otherwise similar to Hunger.
+
+.3+| Mood .3+| Decreased during dangerous situations, being injured, poisoned, etc. Bad mood corresponds to bad mental condition. Bad mood negatively influences hero walking speed, attack accuracy, or other performance factors.
+
+| Fear | Influenced by dangerous situations.
+| Sanity | TODO
+| Mood | TODO
+ 
+|===
+
+## Leveling up
+
+TODO
+
+## Crafting
+
+TODO
+
+## Gameplay
+
+TODO
+
+## World/environment
+
+TODO
+
+## Opponents
+
+TODO
+
+## Graphics
+
+TODO
+
+
