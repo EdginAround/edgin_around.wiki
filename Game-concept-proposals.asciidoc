@@ -59,7 +59,16 @@ Possible ways to level-up:
 
 ## Crafting
 
-TODO
+|===
+| Name | Description
+
+| Basic Crafting
+| This version of crafting is inspired by `Don't Starve`. Craft recipes consist list of items. Only these items in the specific amount can be used.
+
+| Category Crafting
+| Like Basic Crafting but recipes are composed from item categories, and every item belongs to at least one category. E.g. a recipe for an axe may require wood and a mineral. Different kinds of stones (rocks, marble, flint) may belong to category "mineral" and wood from different kind of trees may belong to category "wood". Different items will give different properties to the crafted item. E.g. in a recipe for upper body clothing item - cow skin may give cold protection, dragon skin may give damage protection, silk may give mood boost.
+
+|===
 
 ## Gameplay
 
