@@ -9,9 +9,9 @@ We will implement the game in small steps - starting from very few very simple c
 a| Implements very basic game setup (the game is not interesting nor fun to play):
 
  * Initial game look-and-feel is chosen
- * Multiplayer mode available (one server for whole world) but no login required. Hero is created when player joins and removed when player disconnects.
- * Very simple game-play with limited number of resources (stones, wood, trees, basic food like mushrooms or berries) and few crafting recipes (axe, spear, clothing).
- * Crafting of very few items.
+ * Basic multiplayer mode available (one server for whole world) but no login required. Hero is created when player joins and removed when player disconnects.
+ * Very simple game-play with limited number of resources (stones, wood, trees, basic food like mushrooms or berries).
+ * Crafting of very few items (axe, spear, clothing).
  * This phase is also the time to clarify goals for next phases.
 
 | Phase 2 | Minimal Viable Product (*MVP*)
@@ -36,8 +36,3 @@ a|
 | To be defined
 
 |===
-
-
-
-
-
