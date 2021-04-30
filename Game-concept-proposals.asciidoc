@@ -114,7 +114,32 @@ TODO
 
 ## Graphics
 
-TODO
+|===
+| Name | Description
+
+| 3D
+a| Both world and mobs are 3D.
+
+Advantages:
+
+ * Many file formats and rendering engines available.
+
+Disadvantages:
+
+ * Preparing 3D models for heroes is relatively complex, we'd like make many people be able to contribute.
+
+| "2.5D"
+a| The world is 2D, but all other elements are flat 2D ("sprites").
+
+Advantages:
+
+ * Drawing 2D elements is much easier than preparing 3D models, so more people will be able to contribute.
+
+Disadvantages:
+
+ * There is no standard file format for sprites, rendering engine nor free software for preparing them.
+
+|===
 
 ## User Interface
 
