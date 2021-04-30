@@ -5,7 +5,7 @@ This page contains game concept proposals. Most of them are not implemented yet.
  * voting or
  * appointing product managers who will pick and further refine them.
 
-In a very big picture: `Edgin' Around` is going to be a game incorporating elements of Battle Royal and Survival genres: players need to gather food and resources need to survive as long as possible and avoid death. 
+In a very big picture: `Edgin' Around` is going to be a game incorporating elements of Battle Royal and Survival genres: players need to gather food and resources needed to survive as long as possible and avoid death. 
 
 # Proposals
 
@@ -21,7 +21,7 @@ Stats are numerical values assigned to players/heroes/mobs describing their cond
 | Health
 a| This is the most important stat. When reaches zero - hero dies or turns into a ghost and drops all or part of the inventory. Alternative proposals:
 
-* increases slowly over time, increase rate can be influences by other stats, eaten food or applied healing items
+* increases slowly over time, increase rate can be influenced by other stats, eaten food or applied healing items
 * can be restored by foods or healing items
 | Health
 | Just like the basic version, but every part of the body can be injured separately.
@@ -33,8 +33,8 @@ a| This is the most important stat. When reaches zero - hero dies or turns into 
 .3+| Mood .3+| Decreased during dangerous situations, being injured, poisoned, etc. Bad mood corresponds to bad mental condition. Bad mood negatively influences hero walking speed, attack accuracy, or other performance factors.
 
 | Fear | Influenced by dangerous situations.
-| Sanity | TODO
-| Mood | TODO
+| Stamina | Physical energy - decreases then performing tasks (running, chopping trees, etc...), restored over time
+| Anger/Rage | Increases when being hit. Enhances attack damage. Decreases effects for bad mood or fear.
  
 |===
 
@@ -48,10 +48,10 @@ Possible ways to level-up:
 | Name | Description
 
 | Skill tree
-| Players can chose to improve or gain ne abilities over time (after time interval or after completing tasks) from a "skill tree".
+| Players can chose to improve or gain new abilities over time (after time interval or after completing tasks) from a "skill tree".
 
 | Items
-| Players can improve their stats by obtaining items (e.g. certain kinds of clothing can give damage resistance, shoes can give speed boost, weapons can give more attack damage)
+| Players can improve their abilities by obtaining items (e.g. certain kinds of clothing can give damage resistance, shoes can give speed boost, weapons can give more attack damage)
 
 | Practice
 | Performing a certain action many times (e.g. shooting an arrow) can improve that skill over time (e.g. accuracy, range).
@@ -66,7 +66,7 @@ Possible ways to level-up:
 | This version of crafting is inspired by `Don't Starve`. Craft recipes consist list of items. Only these items in the specific amount can be used.
 
 | Category Crafting
-| Like Basic Crafting but recipes are composed from item categories, and every item belongs to at least one category. E.g. a recipe for an axe may require wood and a mineral. Different kinds of stones (rocks, marble, flint) may belong to category "mineral" and wood from different kind of trees may belong to category "wood". Different items will give different properties to the crafted item. E.g. in a recipe for upper body clothing item - cow skin may give cold protection, dragon skin may give damage protection, silk may give mood boost.
+| Like Basic Crafting but recipes are composed from item categories, and every item belongs to at least one category. E.g. a recipe for an axe may require wood and a mineral. Different kinds of stones (rocks, marble, flint) may belong to category "mineral" and wood from different kinds of trees may belong to category "wood". Different items will give different properties to the crafted item. E.g. in a recipe for upper body clothing item - cow skin may give cold protection, dragon skin may give damage protection, silk may give mood boost.
 
 |===
 
@@ -81,7 +81,7 @@ There are many modes possible. Depending on player preferences they may like lon
 | Pretty much like `Don't Starve Together` - players are free to explore the world in their own pace, create base, level-up and pick quests at will.
 
 | Raising See level
-| This mode is similar to many Battle Royal games. Players compete alone or on teams up to five players to be the last standing player/team. As the number of players decreases (to force player-to-player encounters) the size of the "save" world decreases - in `Edgin' Around` it may be raising see level. This is a very fast paced mode - each play-through takes 10-50 minutes. Focus is more on combat than crafting, so valuable items may be dropped by computer/AI controlled monsters/mobs/bosses or random events.
+| This mode is similar to many Battle Royal games. Players compete alone or on teams (up to five players) to be the last standing player/team. As the number of players decreases (to force player-to-player encounters) the size of the "save" world decreases - in `Edgin' Around` it may be raising see level. This is a very fast paced mode - each play-through takes 10-50 minutes. Focus is more on combat than crafting, so valuable items may be dropped by computer/AI controlled monsters/mobs/bosses or random events.
 
 | Save the world
 | (_This is just a draft of a proposal_) The environment is very unstable, so to make sure the players survive they have to, not only survive in the environment, but also protect all the ecosystems to prevent them from a collapse.
