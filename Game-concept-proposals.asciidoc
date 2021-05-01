@@ -57,6 +57,33 @@ Possible ways to level-up:
 | Performing a certain action many times (e.g. shooting an arrow) can improve that skill over time (e.g. accuracy, range).
 |===
 
+## Inventory
+
+Inventory is the storage space for items that heroes can carry with them. Think about it as pockets or bags.
+
+|===
+| Name | Description
+
+| Slots
+| The inventory may be composed of a given number of slots. Each slot can contain a certain number of items of the same type.
+
+| Storage
+| The inventory may have no slots, just size limit. It can contain any number of item types as long as sum of their volumes don't exceed the total storage space.
+
+| Pockets and backpack
+a| There may be two variants of the inventory available:
+
+* *pockets* - visible most of the time for easy access and swapping
+* *backpack* - additional storage, hidden most of the time to avoid clutter on the screen
+
+| Variable size
+| Size of the inventory may depend of what clothes are used - the more pockets clothes have, the bigger the storage space.
+
+| Speed
+| Items may have assigned weight. Hero may be slowed down when the inventory is too heavy.
+
+|===
+
 ## Crafting
 
 |===
