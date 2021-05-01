@@ -159,7 +159,30 @@ Disadvantages:
 
 image::https://user-images.githubusercontent.com/2070114/116775690-89dd6d00-aa8e-11eb-8bc0-e5fc0808a44e.png[Experimental user interface]
 
-TODO
+|===
+| Number | Name | Description
+
+| 1 | Stats
+| Displays hero stats.
+
+| 2 | Action Rings
+| We'd like to make the player to be able to use both hands of the hero they control. Action rings combine joystick and action buttons functionality. The main wheels of action rings allow to control hero movements (the left one) and camera orientation (the right one). Secondary buttons (placed beside the main whee within the ring) provide access to actions assigned to items held in hands. E.g.: if there is no item in the hand, actions may be "grab the closest item" or "hit with a bare fist"; if an axe is held, actions may be: "chop the closest three" or "throw to an enemy".
+
+| 3 | "Tab" buttons
+| Open full screen (semitransparent) view providing additional functionality, e.g: crafting, full inventory preview, clothing selection, map, chat, settings.
+
+| 4 | Focus area
+a| Different situations will require additional controls. To avoid clutter we don't want to display them all at once. Instead the player will be able to choose which set of controls will be visible (using buttons from "focus selection area"). Focus situations may include:
+
+* quick inventory preview (only pockets, not whole inventory) and item switching/dropping
+* picking a selected item from many items on the ground
+* locking attack on a selected enemy
+* special skills and hero-unique abilities
+
+| 5 | Focus selection area
+| Contains buttons allowing to change the focus area.
+
+|===
 
 ## Platform
 
