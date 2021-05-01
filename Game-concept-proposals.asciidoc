@@ -166,7 +166,7 @@ image::https://user-images.githubusercontent.com/2070114/116775690-89dd6d00-aa8e
 | Displays hero stats.
 
 | 2 | Action Rings
-| We'd like to make the player to be able to use both hands of the hero they control. Action rings combine joystick and action buttons functionality. The main wheels of action rings allow to control hero movements (the left one) and camera orientation (the right one). Secondary buttons (placed beside the main whee within the ring) provide access to actions assigned to items held in hands. E.g.: if there is no item in the hand, actions may be "grab the closest item" or "hit with a bare fist"; if an axe is held, actions may be: "chop the closest three" or "throw to an enemy".
+| We'd like to make the player to be able to use both hands of the hero they control. Action rings combine joystick and action buttons functionality. The main wheels of action rings allow to control hero movements (the left one) and camera orientation (the right one). Secondary buttons (placed beside the main wheel within the ring) provide access to actions assigned to items held in hands. E.g.: if there is no item in the hand, actions may be "grab the closest item" or "hit with a bare fist"; if an axe is held, actions may be: "chop the closest three" or "throw to an enemy".
 
 | 3 | "Tab" buttons
 | Open full screen (semitransparent) view providing additional functionality, e.g: crafting, full inventory preview, clothing selection, map, chat, settings.
@@ -180,7 +180,7 @@ a| Different situations will require additional controls. To avoid clutter we do
 * special skills and hero-unique abilities
 
 | 5 | Focus selection area
-| Contains buttons allowing to change the focus area.
+| Contains buttons allowing to change the focus area and quick binary settings (e.g. switch health bars on and off).
 
 |===
 
@@ -197,4 +197,12 @@ a| Different situations will require additional controls. To avoid clutter we do
 
 ## Monetizing
 
-TODO
+Monetization is important in a long run to be able to pay for many servers around the world to reduce players ping.
+
+|===
+| Name | Description
+
+| Crowdfunding | In the initial phase we can start campaigns on crowdfunding platforms.
+| In-game items | In later phases we can sell in-game items, e.g. hero and item skins.
+
+|===
