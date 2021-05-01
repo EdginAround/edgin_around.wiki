@@ -147,7 +147,14 @@ TODO
 
 ## Platform
 
-TODO
+|===
+| Name | Explanation
+
+| Android | That's our main target platform now.
+| Desktop (multi-platform) | Currently there is simple desktop version of the game, but it's meant only for debugging.
+| iOS | We can create a version for iOS if we gather enough money to buy iPhone, iBook and licenses. Or if someone with access to those will contribute code.
+
+|===
 
 ## Monetizing
 
