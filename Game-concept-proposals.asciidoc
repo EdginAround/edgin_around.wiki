@@ -157,6 +157,8 @@ Disadvantages:
 
 ## User Interface
 
+image::https://user-images.githubusercontent.com/2070114/116775690-89dd6d00-aa8e-11eb-8bc0-e5fc0808a44e.png[Experimental user interface]
+
 TODO
 
 ## Platform
