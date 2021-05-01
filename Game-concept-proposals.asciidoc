@@ -110,7 +110,21 @@ All modes contain elements of *competition* and *cooperation* between players.
 
 ## Opponents
 
-TODO
+There will be various kinds of computer/AI controlled mobs. Some will be neutral to the player, but some will be hostile. The more powerful the opponent is, the better loot should it drop upon death.
+
+|===
+| Name | Description
+
+| Wild animals
+| If the main theme of the game will be focused of peaceful survival in the nature without destroying it: the opponents may be resembling Earth's wild animals: wolves, bears, lions, etc. 
+
+| Magical creatures
+| If the main theme of the game will be focused on combat with other players: the opponents may be magical creatures/bosses dropping magical items and spells upon death which can be used in combat against other players. (Think about `spells` as `skills` in MOBA games).
+
+| Tribes
+| Some mobs may live in tribes in villages. Every tribe has king/warlord/chief/shaman who has a unique item dropped upon death. If player has this item in the inventory, they can control whole tribe gaining minions who can help automate some tasks. Player can build new villages but has to make sure they are sustainable by providing food sources. Every tribe will have unique characteristics.
+
+|===
 
 ## Graphics
 
