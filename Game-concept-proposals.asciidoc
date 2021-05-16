@@ -108,7 +108,10 @@ There are many modes possible. Depending on player preferences they may like lon
 | Pretty much like `Don't Starve Together` - players are free to explore the world in their own pace, create base, level-up and pick quests at will.
 
 | Raising See level
-| This mode is similar to many Battle Royal games. Players compete alone or on teams (up to five players) to be the last standing player/team. As the number of players decreases (to force player-to-player encounters) the size of the "save" world decreases - in `Edgin' Around` it may be raising see level. This is a very fast paced mode - each play-through takes 10-50 minutes. Focus is more on combat than crafting, so valuable items may be dropped by computer/AI controlled monsters/mobs/bosses or random events.
+| This mode is similar to many Battle Royal games. Players compete alone or in teams (up to five players) to be the last standing player/team. As the number of players decreases (to force player-to-player encounters) the size of the "save" world decreases - in `Edgin' Around` it may be raising see level. This is a very fast paced mode - each play-through takes 10-50 minutes. Focus is more on combat than crafting, so valuable items may be dropped by computer/AI controlled monsters/mobs/bosses or random events.
+
+| Orienteering
+| Players compete alone or in small teams to visit a certain number of checkpoints in the shortest amount of time. Player or team who collects tokens from all check-points in the shortest time wins. Map is always generated randomly and upon reaching a checkpoint players are given instruction how to find the next one. Checkpoints are located in different ecosystems, e.g. to get to the checkpoint located near to the north pole, players first have to craft warm clothing; before getting to checkpoints located on islands, players have to craft a raft. This mode is inspired by sport called link:https://en.wikipedia.org/wiki/Orienteering[foot orienteering]
 
 | Save the world
 | (_This is just a draft of a proposal_) The environment is very unstable, so to make sure the players survive they have to, not only survive in the environment, but also protect all the ecosystems to prevent them from a collapse.
